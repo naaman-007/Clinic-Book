@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="200" viewBox="0 0 980 200">
+<title>ClinicBook animated header</title>
+<defs><linearGradient id="bg"><stop stop-color="#0b2c40"/><stop offset="1" stop-color="#087e83"/></linearGradient></defs>
+<rect width="980" height="200" rx="26" fill="url(#bg)"/>
+<circle cx="760" cy="102" r="46" fill="none" stroke="#8de1df" stroke-width="2" opacity=".55"><animate attributeName="r" values="46;77;46" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".55;.08;.55" dur="3s" repeatCount="indefinite"/></circle>
+<path d="M645 105h67l16-22 18 41 17-65 20 46h65" fill="none" stroke="#8de1df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="103" fill="#fff" font-family="Arial,sans-serif" font-size="63" font-weight="700">ClinicBook</text>
+<text x="68" y="147" fill="#c5f0ee" font-family="Arial,sans-serif" font-size="24">Clinic appointment booking</text>
+</svg>
