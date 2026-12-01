@@ -1,6 +1,7 @@
 # ClinicBook
 
 ![ClinicBook animated banner](assets/clinicbook-banner.svg)
+<p><strong><a href="https://naaman-007.github.io/Clinic-Book/">Open the live website</a></strong></p>
 
 **ClinicBook is a browser-based appointment booking project built with HTML, CSS, and vanilla JavaScript.** It replaces a paper appointment register with a date-based schedule that prevents duplicate bookings for the same doctor and time in the current browser.
 
