@@ -7,6 +7,7 @@
 ![Doctor talking with a patient in a bright clinic](assets/clinic-consultation.jpg)
 
 *Illustrative clinic photo used on the ClinicBook home page.*
+<p><strong><a href="(https://naaman-007.github.io/Clinic-Book/)">Open the live website</a></strong></p>
 
 ## Features
 
